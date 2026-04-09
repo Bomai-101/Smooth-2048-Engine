@@ -1,0 +1,7 @@
+.gradle/
+build/
+.vscode/
+bin/
+*.class
+*.jar
+.DS_Store
