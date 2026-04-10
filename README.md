@@ -1,4 +1,3 @@
-```markdown
 # Smooth-2048-Engine
 
 [![Java 17](https://img.shields.io/badge/Java-17-orange.svg)](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
